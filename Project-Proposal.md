@@ -1,1 +1,1 @@
-https://docs.google.com/document/d/1jvNNbBoTlroIwdb26LooPsjEi_dqTZUmqCqpsyFro64/edit?usp=sharing
+[Project Proposal](https://docs.google.com/document/d/1jvNNbBoTlroIwdb26LooPsjEi_dqTZUmqCqpsyFro64/edit?usp=sharing)
